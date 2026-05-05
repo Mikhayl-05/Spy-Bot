@@ -1,0 +1,9 @@
+opencv-python
+requests
+pyautogui
+psutil
+pynput
+sounddevice
+Pillow
+pywin32
+numpy

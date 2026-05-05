@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller folders
+build/
+dist/
+*.spec
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Bot outputs and sensitive logs
+/Hasil Bot/
+/Hasil Bot Hardened/
+/Spy bot ulti/
+*.log
+temp_ss.png
+silent_cam.jpg
+alert_ss.png
+key_log.txt
+custom_name.txt
+
+# OS generated files
+.DS_Store
+Thumbs.db
